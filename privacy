@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zippy - Politique de confidentialité</title>
+  <style>
+    :root {
+      --primary: #6366f1; /* Indigo vibrant pour le côté "Zippy" */
+      --primary-hover: #4f46e5;
+      --bg: #f8fafc;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --card-bg: #ffffff;
+      --radius: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Petit effet de gradient en haut de page */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--primary), #a855f7);
+      z-index: 10;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 60px auto;
+      background: var(--card-bg);
+      padding: 50px;
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+      border: 1px solid #f1f5f9;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.025em;
+    }
+
+    .muted {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 10px;
+    }
+
+    h2 {
+      margin-top: 45px;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Petit indicateur visuel devant les titres H2 */
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 24px;
+      background: var(--primary);
+      border-radius: 4px;
+    }
+
+    p {
+      margin: 16px 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      list-style: none;
+    }
+
+    li {
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    li::before {
+      content: "→";
+      position: absolute;
+      left: -25px;
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    strong {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s ease;
+      border-bottom: 1px solid transparent;
+    }
+
+    a:hover {
+      color: var(--primary-hover);
+      border-bottom-color: var(--primary-hover);
+    }
+
+    .footer {
+      margin-top: 60px;
+      padding-top: 30px;
+      border-top: 1px solid #f1f5f9;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        margin: 20px;
+        padding: 30px 20px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="logo-text">Zippy</span>
+      <h1>Politique de confidentialité</h1>
+      <p class="muted">Dernière mise à jour : 21 avril 2026</p>
+    </header>
+
+    <p>
+      Cette politique de confidentialité explique comment l’application
+      <strong>Zippy</strong> collecte, utilise et protège les informations des utilisateurs.
+    </p>
+
+    <h2>1. Données collectées</h2>
+    <p>
+      L’application ne collecte pas directement de données personnelles identifiables telles que votre nom,
+      votre adresse postale ou votre numéro de téléphone.
+    </p>
+    <p>
+      Cependant, certains services tiers utilisés dans l’application peuvent collecter des données techniques :
+    </p>
+    <ul>
+      <li>Identifiants d’appareil ;</li>
+      <li>Données d’utilisation ;</li>
+      <li>Données publicitaires ;</li>
+      <li>Informations de diagnostic et de performance.</li>
+    </ul>
+
+    <h2>2. Publicité</h2>
+    <p>
+      L’application peut afficher des annonces fournies par des services tiers, comme <strong>Google AdMob</strong>.
+      Ces services utilisent des données techniques pour diffuser des publicités pertinentes.
+    </p>
+
+    <h2>3. Services tiers</h2>
+    <p>
+      L’application utilise des services de confiance :
+    </p>
+    <ul>
+      <li>Google AdMob (Monétisation)</li>
+    </ul>
+    <p>
+      Ces services disposent de leurs propres politiques de confidentialité que nous vous invitons à consulter.
+    </p>
+
+    <h2>4. Utilisation des données</h2>
+    <p>Les données traitées par les tiers servent à :</p>
+    <ul>
+      <li>Améliorer l’expérience utilisateur ;</li>
+      <li>Assurer le bon fonctionnement de l’application ;</li>
+      <li>Afficher et mesurer les annonces ;</li>
+      <li>Détecter les bugs techniques.</li>
+    </ul>
+
+    <h2>5. Partage des données</h2>
+    <p>
+      <strong>Nous ne vendons pas vos données.</strong> Les informations sont traitées uniquement via les services tiers nécessaires au fonctionnement de Zippy.
+    </p>
+
+    <h2>6. Sécurité</h2>
+    <p>
+      La sécurité de vos données est une priorité. Nous utilisons des protocoles standards, bien qu’aucune méthode ne soit sécurisée à 100%.
+    </p>
+
+    <h2>7. Enfants</h2>
+    <p>
+      Zippy ne collecte pas sciemment de données concernant les mineurs. Contactez-nous si vous constatez une anomalie.
+    </p>
+
+    <h2>8. Modifications</h2>
+    <p>
+      Cette politique peut évoluer. Les mises à jour seront publiées ici avec une nouvelle date de révision.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Une question ? Écrivez-nous à : 
+      <a href="mailto:labasquelucas@gmail.com">labasquelucas@gmail.com</a>
+    </p>
+
+    <div class="footer">
+      © 2026 <strong>Zippy</strong>. Développé avec passion.
+    </div>
+  </div>
+</body>
+</html>
